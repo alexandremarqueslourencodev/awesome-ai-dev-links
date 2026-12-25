@@ -113,6 +113,7 @@ Coleção organizada de repositórios, ferramentas e recursos — com links dire
 - [recordly](https://github.com/webadderallorg/recordly) — crie vídeos demo polidos sem saber editar.
 
 ## 🎬 Vídeo & Edição
+- [Awesome Claude Video Skills](https://github.com/alexandremarqueslourencodev/awesome-claude-video-skills) — catálogo especializado de skills oficiais e comunitárias para HyperFrames, Remotion, OpenShorts e fluxos de produção audiovisual.
 - [OpenChatCut](https://github.com/0xsline/OpenChatCut) — editor de vídeo conversacional com IA, local-first, Remotion.
 - [FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) — agente de edição de vídeo dirigido por intenção.
 - [autoclip](https://github.com/artbyjazi/autoclip) — cortador de vídeo IA offline (Whisper + Ollama), clipes 9:16.
