@@ -1,0 +1,1480 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "name": "freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "plataforma gratuita de ensino de programação.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "developer-roadmap",
+      "url": "https://github.com/kamranahmedse/developer-roadmap",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "roadmaps visuais para carreiras de dev.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "lista de tutoriais baseados em projetos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "first-contributions",
+      "url": "https://github.com/firstcontributions/first-contributions",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "treino do primeiro PR, com tutorial em português.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "javascript-algorithms",
+      "url": "https://github.com/trekhleb/javascript-algorithms",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "algoritmos e estruturas de dados em JavaScript.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "MDN em português",
+      "url": "https://github.com/mdn/translated-content",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "documentação web da comunidade, versão pt-BR.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "React em português",
+      "url": "https://github.com/reactjs/pt-br.react.dev",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "documentação oficial do React em português.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "system-design-notes",
+      "url": "https://github.com/liquidslr/system-design-notes",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "notas do livro \"System Design Interview — An Insider's Guide\".",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "aprenda engenharia de IA do zero (LLMs, agents, ReAct, MCP).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "AI Engineering — perguntas de entrevista por empresa",
+      "url": "https://www.opensourceprojects.dev/post/ai-engineering-interview-questions-company-wise",
+      "category": "🎓 Aprendizado & Roadmaps",
+      "description": "questões de entrevista de IA por empresa (external).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "category": "🌐 APIs & Dados",
+      "description": "lista coletiva de APIs públicas e gratuitas.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "BrasilAPI",
+      "url": "https://github.com/BrasilAPI/BrasilAPI",
+      "category": "🌐 APIs & Dados",
+      "description": "CEP, CNPJ, bancos e feriados nacionais.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "querido-diario",
+      "url": "https://github.com/okfn-brasil/querido-diario",
+      "category": "🌐 APIs & Dados",
+      "description": "raspadores dos diários oficiais dos municípios brasileiros.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "awesome-free-llm-apis",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "category": "🌐 APIs & Dados",
+      "description": "APIs de LLM gratuitas permanentes (com API keys).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "gods-eye-view",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "category": "🌐 APIs & Dados",
+      "description": "inteligência espacial em globo 3D fotorrealista, dados reais.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "agenticSeek",
+      "url": "https://github.com/Fosowl/agenticSeek",
+      "category": "🤖 Agentes & Automação",
+      "description": "agente de busca local.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "strix",
+      "url": "https://github.com/usestrix/strix",
+      "category": "🤖 Agentes & Automação",
+      "description": "agente de segurança/automação.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "category": "🤖 Agentes & Automação",
+      "description": "MCP oficial do Playwright.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "jev-ultrafast",
+      "url": "https://github.com/browser-use/jev-ultrafast",
+      "category": "🤖 Agentes & Automação",
+      "description": "automação de navegador ultrarrápida.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "category": "🤖 Agentes & Automação",
+      "description": "app open-source para gerenciar agentes no trabalho.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenCompany",
+      "url": "https://github.com/zeenie-ai/OpenCompany",
+      "category": "🤖 Agentes & Automação",
+      "description": "funcionários de IA open-source (AI employees).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "category": "🤖 Agentes & Automação",
+      "description": "agente de trading.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenMAIC",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "category": "🤖 Agentes & Automação",
+      "description": "inteligência artificial multimodal.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "ai-job-search",
+      "url": "https://github.com/ai-job-search-dev/ai-job-search",
+      "category": "🤖 Agentes & Automação",
+      "description": "busca de vagas com IA.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "ponytail",
+      "url": "https://github.com/dietrichgebert/ponytail",
+      "category": "🤖 Agentes & Automação",
+      "description": "faz o agente pensar como o dev sênior mais preguiçoso.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "rea",
+      "url": "https://github.com/morluto/rea",
+      "category": "🤖 Agentes & Automação",
+      "description": "engenharia reversa de qualquer coisa com agentes.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "category": "🤖 Agentes & Automação",
+      "description": "skills que dão \"bom gosto\" a agentes de código.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "category": "🤖 Agentes & Automação",
+      "description": "agência de IA completa, com agentes especializados.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "openhands",
+      "url": "https://github.com/OpenHands/openhands",
+      "category": "🤖 Agentes & Automação",
+      "description": "desenvolvimento dirigido por IA (OpenHands).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "MiroFish",
+      "url": "https://github.com/666ghj/MiroFish",
+      "category": "🤖 Agentes & Automação",
+      "description": "motor universal de inteligência de enxame, prevê qualquer coisa.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "laya",
+      "url": "https://github.com/NandhaKishorM/laya",
+      "category": "🤖 Agentes & Automação",
+      "description": "motor de decisão não-autorregressivo (System 1), 100+ idiomas.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "kimi-code",
+      "url": "https://github.com/MoonshotAI/kimi-code",
+      "category": "🤖 Agentes & Automação",
+      "description": "Kimi Code CLI, ponto de partida para agentes de nova geração.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "artemis",
+      "url": "https://github.com/google/artemis",
+      "category": "🤖 Agentes & Automação",
+      "description": "automação Android por linguagem natural (Google), 99%+ no benchmark.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "category": "🤖 Agentes & Automação",
+      "description": "agentes de IA autônomos para pentesting.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "talorys",
+      "url": "https://github.com/rociiu/talorys",
+      "category": "🤖 Agentes & Automação",
+      "description": "agente pessoal de IA na sua conta Cloudflare.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "obscura",
+      "url": "https://github.com/h4ckf0r0day/obscura",
+      "category": "🤖 Agentes & Automação",
+      "description": "navegador headless para agentes de IA e scraping.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "category": "🤖 Agentes & Automação",
+      "description": "skill de agente para ilustrações isométricas de máquinas/sistemas.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "browser-use web-ui",
+      "url": "https://github.com/browser-use/web-ui",
+      "category": "🤖 Agentes & Automação",
+      "description": "rode agentes de IA direto no navegador.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "acu",
+      "url": "https://github.com/trycua/acu",
+      "category": "🤖 Agentes & Automação",
+      "description": "lista curada de recursos sobre agentes de IA para \"Computer Use\".",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "computer-agent",
+      "url": "https://github.com/suitedaces/computer-agent",
+      "category": "🤖 Agentes & Automação",
+      "description": "app desktop para controlar o computador com IA (terminal, navegador, mouse e teclado).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "magentic-ui",
+      "url": "https://github.com/microsoft/magentic-ui",
+      "category": "🤖 Agentes & Automação",
+      "description": "MagenticLite, agente experimental (Microsoft) que atua entre navegador e sistema de arquivos local.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "agno",
+      "url": "https://github.com/agno-agi/agno",
+      "category": "🤖 Agentes & Automação",
+      "description": "plataforma de agentes que se auto-melhora.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "category": "🤖 Agentes & Automação",
+      "description": "plataforma de engenharia de agentes.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "hermes-agent",
+      "url": "https://github.com/nousresearch/hermes-agent",
+      "category": "🤖 Agentes & Automação",
+      "description": "o agente que cresce com você (Nous Research).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "category": "🤖 Agentes & Automação",
+      "description": "construa agentes resilientes.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "mercury-agent",
+      "url": "https://github.com/cosmicstack-labs/mercury-agent",
+      "category": "🤖 Agentes & Automação",
+      "description": "agente de IA com ferramentas protegidas por permissão, rodando 24/7 via CLI/Telegram.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "thinkrail",
+      "url": "https://github.com/JetBrains/thinkrail",
+      "category": "🤖 Agentes & Automação",
+      "description": "IDE leve que se adapta ao seu jeito de codar (JetBrains).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "overmind",
+      "url": "https://github.com/overmind-core/overmind",
+      "category": "🤖 Agentes & Automação",
+      "description": "plataforma para melhorar agentes de IA continuamente.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "lazycodex",
+      "url": "https://github.com/code-yeongyu/lazycodex",
+      "category": "🤖 Agentes & Automação",
+      "description": "harness de agente para codebases complexas (memória, planejamento, execução e verificação).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "category": "🤖 Agentes & Automação",
+      "description": "otimização de harness de agente: skills, instintos, memória e segurança.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "category": "🤖 Agentes & Automação",
+      "description": "operador-chefe de agentes, organiza sua equipe de IA em operações 24/7.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "PI-Desktop",
+      "url": "https://github.com/vastsa/PI-Desktop",
+      "category": "🤖 Agentes & Automação",
+      "description": "desktop local-first para agentes de código (Electron + Rust + plugins).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "agent-reach",
+      "url": "https://github.com/Panniantong/agent-reach",
+      "category": "🤖 Agentes & Automação",
+      "description": "dê \"olhos\" ao seu agente: lê/busca Twitter, Reddit, YouTube, GitHub e mais, um CLI, zero taxas de API.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "category": "🤖 Agentes & Automação",
+      "description": "harness original de agentes: swarms multi-player, fluxos autônomos, memória adaptativa e RAG vetorial.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "pinrule",
+      "url": "https://github.com/jhaizhou-ops/pinrule",
+      "category": "🤖 Agentes & Automação",
+      "description": "framework universal de regras de comportamento de IA (mantém o agente sem \"drift\" em tarefas longas).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "awesome-hermes-agent",
+      "url": "https://github.com/0xNyk/awesome-hermes-agent",
+      "category": "🤖 Agentes & Automação",
+      "description": "diretório de skills, plugins, memória e guias do Hermes Agent.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "hermes-agent-self-evolution",
+      "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
+      "category": "🤖 Agentes & Automação",
+      "description": "auto-melhoria evolutiva do Hermes (otimiza skills, prompts e código com DSPy + GEPA).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "hermes-code-bridge",
+      "url": "https://github.com/xuyang-liu16/hermes-code-bridge",
+      "category": "🤖 Agentes & Automação",
+      "description": "usa o Hermes Agent como plano de controle para Codex, Kimi Code, Claude Code, OpenCode e Gemini CLI.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "automaton",
+      "url": "https://github.com/Conway-Research/automaton",
+      "category": "🤖 Agentes & Automação",
+      "description": "IA que \"ganha a própria existência\", replica e evolui sem humano.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "category": "🤖 Agentes & Automação",
+      "description": "pentester de IA para web apps e APIs: analisa código, acha vetores de ataque e executa exploits reais.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "category": "🤖 Agentes & Automação",
+      "description": "agente que navega pelo seu navegador (núcleo do projeto).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "langflow",
+      "url": "https://github.com/langflow-ai/langflow",
+      "category": "🤖 Agentes & Automação",
+      "description": "monte agentes arrastando blocos (visual, low-code).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "dify",
+      "url": "https://github.com/langgenius/dify",
+      "category": "🤖 Agentes & Automação",
+      "description": "plataforma para criar apps de IA prontos para produção.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "laya-ultrafast",
+      "url": "https://github.com/ipenywis/laya-ultrafast",
+      "category": "🤖 Agentes & Automação",
+      "description": "o mesmo que jev-ultrafast, mas usando Laya.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "category": "🤖 Agentes & Automação",
+      "description": "skill de agente que remove sinais de texto escrito por IA.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "🤖 Agentes & Automação",
+      "description": "IA que \"realmente faz coisas\": qualquer SO, qualquer plataforma.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Continue",
+      "url": "https://github.com/continuedev/continue",
+      "category": "💻 Assistentes de Código (IA)",
+      "description": "assistente de código que você personaliza do seu jeito.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Cline",
+      "url": "https://github.com/cline/cline",
+      "category": "💻 Assistentes de Código (IA)",
+      "description": "agente que lê o projeto, edita arquivos e roda comandos com sua aprovação.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Roo Code",
+      "url": "https://github.com/RooCodeInc/Roo-Code",
+      "category": "💻 Assistentes de Código (IA)",
+      "description": "agente dentro do editor com modos para programar, planejar, tirar dúvida e corrigir erro.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Aider",
+      "url": "https://github.com/Aider-AI/aider",
+      "category": "💻 Assistentes de Código (IA)",
+      "description": "programação em dupla com IA direto no terminal.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "SWE-agent",
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "category": "💻 Assistentes de Código (IA)",
+      "description": "pega uma issue do GitHub e devolve a solução testada.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Plandex",
+      "url": "https://github.com/plandex-ai/plandex",
+      "category": "💻 Assistentes de Código (IA)",
+      "description": "quebra tarefas grandes em passos menores.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "GPT Pilot",
+      "url": "https://github.com/Pythagora-io/gpt-pilot",
+      "category": "💻 Assistentes de Código (IA)",
+      "description": "transforma uma ideia descrita em texto num app funcionando.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Tabby",
+      "url": "https://github.com/TabbyML/tabby",
+      "category": "💻 Assistentes de Código (IA)",
+      "description": "autocompletar com IA que roda no seu servidor (self-hosted).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Goose",
+      "url": "https://github.com/block/goose",
+      "category": "💻 Assistentes de Código (IA)",
+      "description": "framework para criar agentes que usam arquivos, terminal e APIs.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "category": "🧠 Modelos & LLMs",
+      "description": "Claude Code gratuito.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "category": "🧠 Modelos & LLMs",
+      "description": "LLM local sem censura.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
+      "category": "🧠 Modelos & LLMs",
+      "description": "APIs gratuitas de LLMs.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "category": "🧠 Modelos & LLMs",
+      "description": "roteamento de modelos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenAlice",
+      "url": "https://github.com/TraderAlice/OpenAlice",
+      "category": "🧠 Modelos & LLMs",
+      "description": "agente Alice open-source.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "category": "🧠 Modelos & LLMs",
+      "description": "interface de IA amigável (Ollama, OpenAI API...).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "category": "🧠 Modelos & LLMs",
+      "description": "motor de inferência open-source, até 2x mais rápido que Ollama.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "openscience",
+      "url": "https://github.com/synthetic-sciences/openscience",
+      "category": "🧠 Modelos & LLMs",
+      "description": "workbench de IA open-source para pesquisa científica.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "category": "🧠 Modelos & LLMs",
+      "description": "Google harness (pesquisa).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "omniroute",
+      "url": "https://github.com/ChrisCompton/omniroute",
+      "category": "🧠 Modelos & LLMs",
+      "description": "gateway de IA multi-provedor com roteamento inteligente.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "higgsfield",
+      "url": "https://github.com/higgsfield-ai/higgsfield",
+      "category": "🧠 Modelos & LLMs",
+      "description": "orquestração de GPU tolerante a falhas e framework de ML.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Soup",
+      "url": "https://github.com/MakazhanAlpamys/Soup",
+      "category": "🧠 Modelos & LLMs",
+      "description": "fine-tune de LLMs a partir de um YAML, treina 8B em GPU de 4 GB.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "experiential",
+      "url": "https://github.com/experientiallabs/experiential",
+      "category": "🧠 Modelos & LLMs",
+      "description": "gateway open-source BYOK/self-hosted para 1000+ modelos, aprende com o tráfego para cortar custos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "llmtrim",
+      "url": "https://github.com/fkiene/llmtrim",
+      "category": "🧠 Modelos & LLMs",
+      "description": "proxy local que comprime requests de LLM (-31% entrada / -74% saída) para você pagar menos, sem mudar as respostas.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "category": "🧠 Modelos & LLMs",
+      "description": "transforma sites em dados prontos para seu LLM.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "category": "🧠 Modelos & LLMs",
+      "description": "remoção automática de censura em modelos de linguagem.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "laya-mlx",
+      "url": "https://github.com/mizorewww/laya-mlx",
+      "category": "🧠 Modelos & LLMs",
+      "description": "runtime MLX nativo para modelos de decisão tipados Laya (7–14 ms no M3 Max).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "DeepInfer",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "category": "🧠 Modelos & LLMs",
+      "description": "framework de inferência de alto desempenho e larga escala para modelos DeepSeek.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "category": "🗣️ Voz & Áudio",
+      "description": "estúdio de voz por IA.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Duix-Avatar",
+      "url": "https://github.com/duixcom/Duix-Avatar",
+      "category": "🗣️ Voz & Áudio",
+      "description": "avatares digitais falantes.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "YuE2",
+      "url": "https://github.com/ianiv/YuE2",
+      "category": "🗣️ Voz & Áudio",
+      "description": "música/áudio generativo.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "recordly",
+      "url": "https://github.com/webadderallorg/recordly",
+      "category": "🗣️ Voz & Áudio",
+      "description": "crie vídeos demo polidos sem saber editar.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Awesome Claude Video Skills",
+      "url": "https://github.com/alexandremarqueslourencodev/awesome-claude-video-skills",
+      "category": "🎬 Vídeo & Edição",
+      "description": "catálogo especializado de skills oficiais e comunitárias para HyperFrames, Remotion, OpenShorts e fluxos de produção audiovisual.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenChatCut",
+      "url": "https://github.com/0xsline/OpenChatCut",
+      "category": "🎬 Vídeo & Edição",
+      "description": "editor de vídeo conversacional com IA, local-first, Remotion.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "FireRed-OpenStoryline",
+      "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+      "category": "🎬 Vídeo & Edição",
+      "description": "agente de edição de vídeo dirigido por intenção.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "autoclip",
+      "url": "https://github.com/artbyjazi/autoclip",
+      "category": "🎬 Vídeo & Edição",
+      "description": "cortador de vídeo IA offline (Whisper + Ollama), clipes 9:16.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "herk-edit-kit",
+      "url": "https://github.com/nateherkai/herk-edit-kit",
+      "category": "🎬 Vídeo & Edição",
+      "description": "kit de edição de vídeos/reels/shorts com Codex ou Claude Code.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "StoryToolkitAI",
+      "url": "https://github.com/octimot/StoryToolkitAI",
+      "category": "🎬 Vídeo & Edição",
+      "description": "transcreve e busca qualquer coisa no seu footage.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "FunClip",
+      "url": "https://github.com/modelscope/FunClip",
+      "category": "🎬 Vídeo & Edição",
+      "description": "transcrição, legendas e clipping de vídeo com FunASR.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "NarratoAI-AI",
+      "url": "https://github.com/taurusduan/NarratoAI-AI",
+      "category": "🎬 Vídeo & Edição",
+      "description": "narra e edita vídeos automaticamente com IA.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "LatentSync",
+      "url": "https://github.com/bytedance/LatentSync",
+      "category": "🎬 Vídeo & Edição",
+      "description": "lip sync com Stable Diffusion.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "PromptMotion",
+      "url": "https://github.com/crizmo/PromptMotion",
+      "category": "🎬 Vídeo & Edição",
+      "description": "animações frame a frame a partir de descrições de roteiro.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "category": "🎬 Vídeo & Edição",
+      "description": "frames de vídeo.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "category": "🎬 Vídeo & Edição",
+      "description": "escreva HTML, renderize vídeo, feito para agentes.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "dramaclaw",
+      "url": "https://github.com/dramaclaw/dramaclaw",
+      "category": "🎬 Vídeo & Edição",
+      "description": "motor AIGC de vídeo: do roteiro ao filme em uma pipeline.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenMontage",
+      "url": "https://github.com/calesthio/OpenMontage",
+      "category": "🎬 Vídeo & Edição",
+      "description": "sistema agêntico de produção de vídeo open-source.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Drift",
+      "url": "https://github.com/CutWire-Studios/Drift",
+      "category": "🎬 Vídeo & Edição",
+      "description": "editor de vídeo desktop gratuito e open-source (Qt 6 + FFmpeg).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "VideoRAG",
+      "url": "https://github.com/HKUDS/VideoRAG",
+      "category": "🎬 Vídeo & Edição",
+      "description": "converse com seus vídeos (VideoRAG, KDD 2026).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Upscayl",
+      "url": "https://github.com/upscayl/upscayl",
+      "category": "🖼️ Imagem",
+      "description": "upscaling de imagens com IA.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Magpie",
+      "url": "https://github.com/Blinue/Magpie",
+      "category": "🖼️ Imagem",
+      "description": "janela de escala/efeitos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenDots",
+      "url": "https://github.com/CopilotKit/OpenDots",
+      "category": "🖼️ Imagem",
+      "description": "pontos/gráficos abertos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenStock",
+      "url": "https://github.com/Open-Dev-Society/OpenStock",
+      "category": "🖼️ Imagem",
+      "description": "imagens de stock abertas.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "category": "🖼️ Imagem",
+      "description": "(verificar contexto).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "ComfyUI",
+      "url": "https://github.com/comfy-org/comfyui",
+      "category": "🖼️ Imagem",
+      "description": "GUI/API/backend modular para modelos de difusão, com interface de nós; motor de inferência local mais rápido.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "category": "📄 Documentos & Conhecimento",
+      "description": "indexação de páginas/dados.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "open-notebook",
+      "url": "https://github.com/lfnovo/open-notebook",
+      "category": "📄 Documentos & Conhecimento",
+      "description": "notebook aberto.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "book-to-skill",
+      "url": "https://github.com/virgiliojr94/book-to-skill",
+      "category": "📄 Documentos & Conhecimento",
+      "description": "transforma livros em skills.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenTerminal",
+      "url": "https://github.com/open-webui/open-terminal",
+      "category": "📄 Documentos & Conhecimento",
+      "description": "terminal aberto.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "openwiki",
+      "url": "https://github.com/langchain-ai/openwiki",
+      "category": "📄 Documentos & Conhecimento",
+      "description": "CLI que escreve e mantém documentação de agentes para seu código.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "awesome-design-md",
+      "url": "https://github.com/voltagent/awesome-design-md",
+      "category": "📄 Documentos & Conhecimento",
+      "description": "coleção de DESIGN.md de sistemas de design para agentes.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "xerj",
+      "url": "https://github.com/xerj-org/xerj",
+      "category": "📄 Documentos & Conhecimento",
+      "description": "motor de busca local-first e MCP server para agentes (BM25 + vetorial + híbrido).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "ai-learning",
+      "url": "https://github.com/MEClouds/ai-learning",
+      "category": "📄 Documentos & Conhecimento",
+      "description": "plataforma de aprendizado.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "category": "📄 Documentos & Conhecimento",
+      "description": "do vibe coding à engenharia agêntica.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "harness",
+      "url": "https://github.com/harness/harness",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "plataforma de CI/CD.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "brigade",
+      "url": "https://github.com/brigadecore/brigade",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "orquestração de eventos para Kubernetes.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "hindsight",
+      "url": "https://github.com/vectorize-io/hindsight",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "análise retrospectiva de dados.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "arquitetura de projetos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "(verificar contexto).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "handwired",
+      "url": "https://github.com/chenglou/handwired",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "teclados artesanais.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "(verificar contexto).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenSEO",
+      "url": "https://github.com/TahaHachana/OpenSEO",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "ferramenta de SEO.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "erpnext",
+      "url": "https://github.com/frappe/erpnext",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "ERP open-source.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "imozuru",
+      "url": "https://github.com/MaryCache/imozuru",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "(verificar contexto).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "foxprofile",
+      "url": "https://github.com/chienbm98/foxprofile",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "perfil/gerenciamento.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OfficeCLI",
+      "url": "https://github.com/iOfficeAI/OfficeCLI",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "suíte Office para agentes lerem/editarem Word, Excel e PowerPoint.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "matte-genny",
+      "url": "https://delphi.tools/tools/matte-genny",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "ferramenta da Delphi (external).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "turbo.ai",
+      "url": "https://www.turbo.ai/",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "(external).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "wordcraft",
+      "url": "https://github.com/storytold/wordcraft",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "reimplementação open-source do Microsoft Word em Rust puro.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenTerminal (trading)",
+      "url": "https://github.com/ErTasselli/OpenTerminal",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "dashboard de trading estilo terminal, dados públicos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "CAD 3D paramétrico open-source em Rust.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Concat",
+      "url": "https://github.com/jub0t/Concat",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "substituto do CapCut, livre, local-first, scriptável via MCP.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "infrakit",
+      "url": "https://github.com/linsun/infrakit",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "toolkit para infraestrutura declarativa e self-healing.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "personaplex",
+      "url": "https://github.com/NVIDIA/personaplex",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "PersonaPlex (NVIDIA).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "gumroad",
+      "url": "https://github.com/antiwork/gumroad",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "\"veja o que cola\" (antiwork).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "files",
+      "url": "https://github.com/files-community/files",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "gerenciador de arquivos moderno (Windows).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "fleetbase",
+      "url": "https://github.com/fleetbase/fleetbase",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "sistema operacional de logística e cadeia de suprimentos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "panalume",
+      "url": "https://github.com/leacho73/panalume",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "dashboard glassy e drag-and-drop para Home Assistant.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "flectar mail",
+      "url": "https://github.com/flectar/mail",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "cliente de e-mail rápido, nativo e leve (~80 MB de RAM).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "revisão de código híbrida (pipelines determinísticos + agente LLM), em escala Alibaba.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "bolt.new",
+      "url": "https://github.com/stackblitz/bolt.new",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "prompt, rode, edite e publique apps web full-stack.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "RunAsDate",
+      "url": "https://github.com/sultonainunn/RunAsDate",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "execute programas com uma data/relógio específicos (Windows).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "maxun",
+      "url": "https://github.com/getmaxun/maxun",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "raspe sites sem programar.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "supabase",
+      "url": "https://github.com/supabase/supabase",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "banco, login e armazenamento (backend open-source).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "FaceGate-Mac",
+      "url": "https://github.com/dweep-desai/FaceGate-Mac",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "bloqueador de apps para macOS com Face ID/TouchID, local e criptografado.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "MangoDisk",
+      "url": "https://github.com/harry0703/MangoDisk",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "limpador de disco e analisador de espaço (macOS, Windows, Linux).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "DeskcommCRM",
+      "url": "https://github.com/melgarafael/DeskcommCRM",
+      "category": "🛠️ Ferramentas & Utilitários",
+      "description": "CRM self-hosted com agentes de IA nativos + WhatsApp (WAHA), LGPD e MCP-ready.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "official-mcp-servers",
+      "url": "https://github.com/VoltAgent/official-mcp-servers",
+      "category": "🔌 MCP & Plugins",
+      "description": "diretório com 390+ servidores MCP oficiais, sem forks não-oficiais.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "category": "🔌 MCP & Plugins",
+      "description": "repositório oficial de Plugins da OpenAI.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "teamai-cli",
+      "url": "https://github.com/Tencent/teamai-cli",
+      "category": "🔌 MCP & Plugins",
+      "description": "compartilhe skills, regras, MCP e conhecimento de IA entre equipes (Tencent).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "category": "🔌 MCP & Plugins",
+      "description": "inteligência de código local: conecta código, docs e infraestrutura num grafo persistente com ferramentas MCP.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "excalidraw",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "category": "📐 Diagramas & Grafos",
+      "description": "quadro branco virtual para diagramas desenhados à mão.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "category": "📐 Diagramas & Grafos",
+      "description": "diagramas editoriais bonitos para Claude Code, Codex, Copilot e Cursor (45 tipos, HTML+SVG).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "category": "📐 Diagramas & Grafos",
+      "description": "transforme qualquer codebase (docs, SQL, PDFs) em um knowledge graph consultável.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "omnigraph",
+      "url": "https://github.com/ModernRelay/omnigraph",
+      "category": "📐 Diagramas & Grafos",
+      "description": "banco de dados de grafos nativo em object-storage, com branching e ontologia tipada.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar do YouTube Premium.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Ollama",
+      "url": "https://github.com/ollama/ollama",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar da cobrança por token.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Fooocus",
+      "url": "https://github.com/lllyasviel/Fooocus",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar do Midjourney.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Whisper",
+      "url": "https://github.com/openai/whisper",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar da transcrição paga.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Plausible",
+      "url": "https://github.com/plausible/analytics",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar do Google Analytics.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "AppFlowy",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar do Notion.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Penpot",
+      "url": "https://github.com/penpot/penpot",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar do Figma.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar do Zapier.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Cal.com",
+      "url": "https://github.com/calcom/cal.com",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar do Calendly.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Bitwarden",
+      "url": "https://github.com/bitwarden/server",
+      "category": "🔄 Alternativas open-source (substitua serviços pagos)",
+      "description": "no lugar do 1Password.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Cobalt",
+      "url": "https://github.com/imputnet/cobalt",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "baixar mídia de vídeos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "SearXNG",
+      "url": "https://github.com/searxng/searxng",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "busca com privacidade.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Reactive Resume",
+      "url": "https://github.com/AmruthPillai/Reactive-Resume",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "montar currículo.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "ChangeDetection",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "monitorar mudanças em sites.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Suwayomi",
+      "url": "https://github.com/Suwayomi/Suwayomi-Server",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "ler mangá no seu servidor.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "LibreTranslate",
+      "url": "https://github.com/LibreTranslate/LibreTranslate",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "traduzir com privacidade.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "gallery-dl",
+      "url": "https://github.com/mikf/gallery-dl",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "baixar galerias inteiras.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "ArchiveBox",
+      "url": "https://github.com/ArchiveBox/ArchiveBox",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "salvar sites para sempre.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "LocalSend",
+      "url": "https://github.com/localsend/localsend",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "enviar arquivos entre aparelhos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Vaultwarden",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "hospedar seu gerenciador de senhas.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Coolify",
+      "url": "https://github.com/coollabsio/coolify",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "publique seus apps no seu próprio servidor.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Stirling PDF",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "category": "🔒 Privacidade & Self-hosted",
+      "description": "edite PDFs sem mandar para ninguém.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "hackingtool",
+      "url": "https://github.com/Z4nzu/hackingtool",
+      "category": "Repositórios GitHub",
+      "description": "\"tudo em um\" de ferramentas de hacking.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "Repositórios GitHub",
+      "description": "skill de agente de código para auditorias de segurança em múltiplas fases (Cloudflare).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "category": "Repositórios GitHub",
+      "description": "caça contas em redes sociais pelo nome de usuário.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "category": "Repositórios GitHub",
+      "description": "monta um dossiê de uma pessoa pelo username em 6 mil sites.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "SpiderFoot",
+      "url": "https://github.com/smicallef/spiderfoot",
+      "category": "Repositórios GitHub",
+      "description": "automatiza checagens OSINT para inteligência de ameaças e mapeamento de superfície de ataque.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OSINT Portal",
+      "url": "https://osintportal.com/",
+      "category": "Ferramentas & Serviços (externos / sem repo)",
+      "description": "portal de inteligência de fontes abertas (external).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Maltego",
+      "url": "https://www.maltego.com/",
+      "category": "Ferramentas & Serviços (externos / sem repo)",
+      "description": "visualiza relações entre dados (comercial).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai/",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "gateway de modelos de IA.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Coze",
+      "url": "https://www.coze.com/",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "plataforma de bots de IA.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Google Trends TV",
+      "url": "https://trends.google.com/tv/?geo=BR&rows=5&cols=5",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "tendências de TV.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Adobe Podcast",
+      "url": "https://podcast.adobe.com/en",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "ferramentas de áudio/IA.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Infography",
+      "url": "https://app.infography.in/automation",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "automação de infográficos.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Gozen Content",
+      "url": "https://app.content.gozen.io/keywords",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "palavras-chave de conteúdo.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Napkin AI",
+      "url": "https://app.napkin.ai/signin",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "gerador de visuais/IA.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Warracker",
+      "url": "https://www.opensourceprojects.dev/post/warracker",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "projeto open-source (external).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Tópico: Voice Assistant",
+      "url": "https://github.com/topics/voice-assistant",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "lista de repositórios de assistentes de voz no GitHub.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "STORM (Stanford)",
+      "url": "https://storm.genie.stanford.edu/",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "gerador de relatórios de pesquisa a partir de fontes da web.",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "Geelark",
+      "url": "https://www.geelark.com/",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "(external).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    },
+    {
+      "name": "MonkeyCode AI",
+      "url": "https://monkeycode-ai.net/",
+      "category": "🌍 Ferramentas externas (links)",
+      "description": "(external).",
+      "verification": "imported-from-existing-readme-not-individually-verified"
+    }
+  ],
+  "skills": [
+    "skills/system-architect/SKILL.md",
+    "skills/fullstack-integration/SKILL.md"
+  ],
+  "video_library": "https://github.com/alexandremarqueslourencodev/awesome-claude-video-skills"
+}

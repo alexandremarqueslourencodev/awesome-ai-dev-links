@@ -277,3 +277,10 @@ Coleção organizada de repositórios, ferramentas e recursos — com links dire
 Iflixai, Orcaide, agente reach, open generativa ai, automation ia que sobrevive, oss scaner, lllm sem filtro censura, Presentinho, Postos, Filé, Helixfoundry, Solidglass, Carrerops, Doeu, Img2interior, Duas, Orca (roda vários agentes de código em worktrees paralelas do git), CLI-Anything (transforma um programa como o GIMP em CLI com saída JSON).
 
 > Gerado automaticamente a partir de uma lista de nomes. Links "verificar contexto" precisam de confirmação manual.
+
+## Para agentes e harnesses
+
+- [AGENTS.md](AGENTS.md) — protocolo de desenvolvimento.
+- [catalog.json](catalog.json) — índice de links do README, importado sem validação individual.
+- [Skills de arquitetura e integração full stack](skills/).
+- [Biblioteca audiovisual operacional](https://github.com/alexandremarqueslourencodev/awesome-claude-video-skills).
